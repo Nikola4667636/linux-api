@@ -1,0 +1,9 @@
+*.o
+*.a
+*.so
+*.so.*
+core
+core.*
+/build/
+**/build/
+**/.lab-tmp/
